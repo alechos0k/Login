@@ -1,0 +1,72 @@
+
+body {
+    background-color: #f8f9fa;
+    font-family: Arial, sans-serif;
+}
+
+.login-card {
+    background-color: white;
+    width: 100%;
+    max-width: 420px;
+    padding: 25px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.10);
+}
+
+.login-card h2 {
+    color: #212529;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.form-control {
+    padding: 10px;
+    background-color: #fff;
+}
+
+.form-control:focus {
+    box-shadow: none;
+    border-color: #86b7fe;
+}
+
+.separador {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #777;
+    margin: 22px 0;
+}
+
+.separador::before,
+.separador::after {
+    content: "";
+    flex: 1;
+    border-bottom: 1px solid #ddd;
+}
+
+.separador::before {
+    margin-right: 10px;
+}
+
+.separador::after {
+    margin-left: 10px;
+}
+
+#btnRegistro {
+    color: #0d6efd;
+    text-decoration: underline;
+}
+
+#mensaje {
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.icono-usuario {
+    font-size: 75px;
+}
+
+[hidden] {
+    display: none !important;
+}
